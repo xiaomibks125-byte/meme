@@ -1,0 +1,1 @@
+Dia tahu celah RCE itu masih terbuka, tapi hatinya memilih cuek dan membiarkannya dieksploitasi lagi, lagi, dan lagi, seolah tak pernah peduli.
